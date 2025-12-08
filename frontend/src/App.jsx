@@ -6,7 +6,7 @@ import {
 } from "react-router-dom";
 import Signin from "./auth/Signin";
 import Home from "./Home";
-import axios from "axios"; 
+import axios from "axios";
 import { useEffect, useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 
